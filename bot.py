@@ -7,7 +7,7 @@ import string
 import secrets
 import datetime
 
-BOT_TOKEN = "MTU2MzkxMjQzMjE3MzE5NTMwNA.GdCak0.YVdvwpX0A45bGz-tj_1ANvJGDbaUbyKB1pU9y4"
+BOT_TOKEN = "MTU2MzkzNDc2OTM1MDE4NTAwMA.GWVjk9.XX2tuZzNoEuuGEey0eDHyCNMd1TYhuxgBrGuxA"
 CF_API_TOKEN = "cfut_nfZyha9zbtwfqVoAX20619enIph23lu098nGaPwV051fd21a"
 CF_NAMESPACE_ID = "342a31dd3b4744878b2ee23fddc4d67d"
 CF_ACCOUNT_ID = "2fd9d10bf625072cdf3155c1688331e0"
